@@ -1,0 +1,6 @@
+{
+    "web3": "Additional rules for Solana/Web3:\n- Use @solana/web3.js v2 with proper connection pooling\n- Always confirm transactions with 'confirmed' commitment\n- Handle wallet disconnection gracefully\n- Use Anchor framework for program interactions\n- Token amounts always use BN.js, never floating point",
+    "payments": "Additional rules for payment systems:\n- All monetary values in cents (integers), never floats\n- Every transaction needs idempotency keys\n- Webhook handlers must be idempotent\n- Always log payment state transitions\n- PCI compliance: never log card numbers or CVVs\n- Latency budget: API responses < 100ms, payment flows < 500ms",
+    "ai-agents": "Additional rules for AI/Agent systems:\n- Stream responses by default, never batch\n- Always set token limits and cost guards\n- Implement graceful degradation when API is down\n- Cache embeddings aggressively\n- Use structured output (JSON mode) for all LLM calls\n- Tool calls need timeout and retry logic",
+    "mobile": "Additional rules for React Native:\n- Use expo-router for navigation\n- Prefer native components over web polyfills\n- Always handle safe area insets\n- Use react-native-reanimated for animations\n- Test on both iOS and Android before shipping"
+}
